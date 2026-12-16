@@ -1,0 +1,1 @@
+# .gitignore that excludes at minimum .venv/, __pycache__/, .env, and OS/editor junk (.DS_Store, .idea/, .vscode/)
