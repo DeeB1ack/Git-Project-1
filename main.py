@@ -9,7 +9,7 @@ debug_mode = os.getenv("DEBUG")
 
 print ("API key:", api_key is not None)
 print ("Debug mode:" , debug_mode)
-print("Database_URL:", database_url)
+print("Database_URL:", database_url is not None)
 if not database_url:
     sys.exit("Error: DATABASE_URL is not set")
 if not api_key:
