@@ -16,5 +16,4 @@ if not api_key:
     sys.exit("Error: API_KEY is not set")
 
 
-
 print ("This was a test for our 1st GIT repo")
