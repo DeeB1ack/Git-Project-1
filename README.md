@@ -19,3 +19,13 @@ Setup:
             DEBUG = being the default value for the developer mode to be active
     Run the program in the terminal with the (.venv) active by reading: 
         python main.py
+
+Output 
+
+1. Empty .env (DATABASE_URL= with nothing after it):
+    Error: DATABASE_URL is missing or empty. Set it in .env
+2. Filled .env:
+    DATABASE_URL loaded: True
+    API_KEY loaded: True
+    Debug mode: True
+    This was a test for our 1st GIT repo
