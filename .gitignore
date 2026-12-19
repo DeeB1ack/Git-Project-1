@@ -10,5 +10,5 @@ __pycache__/
 
 #OS/Editor junk
 .DS_Store
-idea/
-vscode/
+.idea/
+.vscode/
